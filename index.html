@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Hospital Management System</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background-color: #f4f4f4;
+    }
+    header {
+      background-color: #007BFF;
+      color: white;
+      padding: 20px 0;
+      text-align: center;
+    }
+    nav {
+      background-color: #343a40;
+      padding: 10px;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 10px;
+      padding: 8px 16px;
+      background-color: #007BFF;
+      border-radius: 4px;
+    }
+    .container {
+      padding: 20px;
+    }
+    .card {
+      background-color: white;
+      padding: 20px;
+      margin: 15px 0;
+      border-radius: 5px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Hospital Management System</h1>
+</header>
+
+<nav>
+  <a href="#dashboard">Dashboard</a>
+  <a href="#add-patient">Add Patient</a>
+  <a href="#view-patients">View Patients</a>
+  <a href="#add-doctor">Add Doctor</a>
+  <a href="#view-doctors">View Doctors</a>
+</nav>
+
+<div class="container">
+  <section id="dashboard" class="card">
+    <h2>Dashboard</h2>
+    <p>Welcome to the Hospital Management System dashboard.</p>
+  </section>
+
+  <section id="add-patient" class="card">
+    <h2>Add Patient</h2>
+    <form>
+      <label>Name: <input type="text" name="patient-name" required></label><br><br>
+      <label>Age: <input type="number" name="age" required></label><br><br>
+      <label>Gender:
+        <select name="gender">
+          <option>Male</option>
+          <option>Female</option>
+          <option>Other</option>
+        </select>
+      </label><br><br>
+      <label>Disease: <input type="text" name="disease" required></label><br><br>
+      <button type="submit">Add Patient</button>
+    </form>
+  </section>
+
+  <section id="view-patients" class="card">
+    <h2>Patient List</h2>
+    <p>No patients to display (this is static content).</p>
+  </section>
+
+  <section id="add-doctor" class="card">
+    <h2>Add Doctor</h2>
+    <form>
+      <label>Name: <input type="text" name="doctor-name" required></label><br><br>
+      <label>Specialization: <input type="text" name="specialization" required></label><br><br>
+      <label>Phone: <input type="tel" name="phone" required></label><br><br>
+      <button type="submit">Add Doctor</button>
+    </form>
+  </section>
+
+  <section id="view-doctors" class="card">
+    <h2>Doctor List</h2>
+    <p>No doctors to display (this is static content).</p>
+  </section>
+</div>
+
+</body>
+</html>
